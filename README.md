@@ -101,6 +101,7 @@ Beende einen laufenden Loop beziehungsweise pausiere den geplanten Aufruf. Siche
 | [raidwatch/raidwatch.sh](raidwatch/raidwatch.sh) | Überwachung und Mailversand. |
 | [raidwatch/raidwatch.env](raidwatch/raidwatch.env) | Konfiguration. |
 | [Screens/](Screens/) | Projektbild und Beispielreports. |
+| [tests/](tests/) | Automatische Prüfungen für Mailversand, RAID-Berichte und Datenorganisation. |
 | [RAIDWatch_Handbuch_Manual_DE-EN_v1.2.pdf](RAIDWatch_Handbuch_Manual_DE-EN_v1.2.pdf) | Ausführliches Handbuch auf Deutsch und Englisch. |
 
 Aktuelle Skriptversion: **v1.2.2**. Der Versionsstand im Handbuchnamen bleibt unverändert.
@@ -207,6 +208,7 @@ Changes are merged into `main` through a pull request. The `validate`, `Analyze 
 | [raidwatch/raidwatch.sh](raidwatch/raidwatch.sh) | Monitoring and email delivery. |
 | [raidwatch/raidwatch.env](raidwatch/raidwatch.env) | Configuration. |
 | [Screens/](Screens/) | Project image and sample reports. |
+| [tests/](tests/) | Automated checks for email delivery, RAID reports, and data scrubbing. |
 | [RAIDWatch_Handbuch_Manual_DE-EN_v1.2.pdf](RAIDWatch_Handbuch_Manual_DE-EN_v1.2.pdf) | Detailed German and English manual. |
 
 Current script version: **v1.2.2**. The version in the manual filename remains unchanged.
