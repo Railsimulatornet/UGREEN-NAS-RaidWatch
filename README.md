@@ -103,7 +103,9 @@ Beende einen laufenden Loop beziehungsweise pausiere den geplanten Aufruf. Siche
 | [Screens/](Screens/) | Projektbild und Beispielreports. |
 | [RAIDWatch_Handbuch_Manual_DE-EN_v1.2.pdf](RAIDWatch_Handbuch_Manual_DE-EN_v1.2.pdf) | Ausführliches Handbuch auf Deutsch und Englisch. |
 
-Aktuelle Skriptversion: **v1.2.1**. Der Versionsstand im Handbuchnamen bleibt unverändert.
+Aktuelle Skriptversion: **v1.2.2**. Der Versionsstand im Handbuchnamen bleibt unverändert.
+
+Die UGOS-Datenorganisation (Data Scrubbing) meldet den beobachteten Start und das Ende per Mail. Der Fortschritt löst keine weiteren Mails aus. Ein degradierter Verbund oder ausgefallene Laufwerke werden auch während der Prüfung gemeldet. Die Endmail zeigt die lokale Uhrzeit, zu der RaidWatch das Ende erkannt hat, die gemessene Laufzeit und etwaige vom Linux-RAID-Treiber gezählte Abweichungen. Zugeordnete UGOS-Volumes erscheinen beim Namen.
 
 ### Dokumentation und Lizenz
 
@@ -207,7 +209,9 @@ Changes are merged into `main` through a pull request. The `validate`, `Analyze 
 | [Screens/](Screens/) | Project image and sample reports. |
 | [RAIDWatch_Handbuch_Manual_DE-EN_v1.2.pdf](RAIDWatch_Handbuch_Manual_DE-EN_v1.2.pdf) | Detailed German and English manual. |
 
-Current script version: **v1.2.1**. The version in the manual filename remains unchanged.
+Current script version: **v1.2.2**. The version in the manual filename remains unchanged.
+
+UGOS Data Organizing (data scrubbing) sends a mail when RaidWatch observes the start and the end. Progress does not send additional mail. Degraded arrays and failed disks are still reported during the scrub. The end mail shows the local time at which RaidWatch detected the end, the observed duration, and any inconsistencies counted by the Linux RAID driver. Associated UGOS volumes are shown by name.
 
 ### Documentation and license
 

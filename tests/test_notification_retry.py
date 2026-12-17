@@ -28,7 +28,7 @@ class NotificationRetryTests(unittest.TestCase):
             first_state = root / "after-failure.env"
             env = dict(os.environ, STATE_FILE=str(state), TEST_MAIL="0", MAIL_FORMAT="text", FORCE_SEND="0",
                        ALERT_ON_CHANGE=alert_on_change, ALERT_COOLDOWN_SECONDS="3600", LOG_NO_CHANGE_RUNS="0",
-                       SUBJECT_PREFIX="[TEST]", NAS_NAME="fixture", TEST_REPORT=current_problem + "|synthetic status",
+                       SUBJECT_PREFIX="[TEST]", NAS_NAME="fixture", TEST_REPORT=current_problem + "|||synthetic status",
                        TEST_CALLS=str(calls), FIRST_STATE=str(first_state))
             code = "set -euo pipefail\n" + "\n".join(function(name) for name in ("load_state", "save_state", "main_once")) + """
 date() { printf 1700000000; }
