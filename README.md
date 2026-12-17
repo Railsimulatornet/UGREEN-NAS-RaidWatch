@@ -116,6 +116,8 @@ Copyright © 2026 **Roman Glos**.
 
 ## English
 
+![RaidWatch overview in English](Screens/RaidWatch_EN.png)
+
 RaidWatch monitors storage status on UGREEN NAS systems running UGOS Pro. When problems or configured status changes occur, the Bash script sends an Outlook-friendly HTML report by email.
 
 ### Features
